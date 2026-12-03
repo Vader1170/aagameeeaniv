@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#0c0709">
+<title>keepsakes</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c0709;color:#f4ecec;font:17px/1.65 "Trebuchet MS","Segoe UI",Tahoma,sans-serif}
+main{max-width:34rem;margin:0 auto;padding:26px 18px 80px}
+h1{font:400 clamp(2.4rem,12vw,3.6rem)/1 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase;margin:.2rem 0 .4rem;text-shadow:3px 0 #ff2f6d}
+h2{font:400 1.2rem Impact,Haettenschweiler,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ffd23f;margin:2.2rem 0 .6rem}
+.sub{font:italic 1.1rem Georgia,serif;color:#a8979b;margin:0 0 .6rem}
+a{color:#ff7a9c}
+.back{display:inline-block;margin-bottom:1rem;font-size:.9rem}
+.rec{border-left:4px solid #ff2f6d;background:#170d11;padding:10px 14px;margin:12px 0}
+.rec b{display:block;font:400 .85rem Impact,sans-serif;letter-spacing:.12em;color:#ff7a9c}
+.rec p{margin:.2rem 0 0}
+.letter p{font:1.1rem/1.7 Georgia,serif;margin:.9rem 0}
+audio{width:100%;margin-top:.6rem}
+.note{font-size:.85rem;color:#a8979b}
+.sealed{opacity:.5;border-left-color:#5a3b45}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">back to the game</a>
+  <h1>keepsakes</h1>
+  <p class="sub">everything he wrote for you. what you have recovered so far, always here. the rest comes back as you play.</p>
+
+  <h2>the records</h2>
+  <p class="note" id="cnt"></p>
+  <div id="recs"></div>
+
+  <h2>the letter</h2>
+  <div id="letter" class="letter"></div>
+
+  <h2>the voice note</h2>
+  <audio id="aud" controls preload="none"></audio>
+  <p class="note" id="audnote">headphones on. the end of it asks you to close your eyes.</p>
+</main>
+<script src="../shared/answers.js"></script>
+<script src="../shared/core.js"></script>
+<script src="../restoration/content.js"></script>
+<script>
+(function () {
+  var OPEN_ALL = false;   // set to true to show everything from the start
+  var C = window.AR_CONTENT || {};
+  var KEYS = ['p1', 'p2', 'p3', 'p4', 'p5', 'p7'], NAMES = ['the night desk', 'the records office', 'the radio room', 'the evidence room', 'the basement', 'the late call'];
+  var done = OPEN_ALL || AR.load('p6') === '1';
+  var r = document.getElementById('recs'), l = document.getElementById('letter'), got = 0;
+  (C.records || []).forEach(function (x, i) {
+    var room = Math.floor(i / 4), ok = OPEN_ALL || (room < 6 ? AR.load(KEYS[room]) === '1' : done);
+    var d = document.createElement('div'); d.className = 'rec' + (ok ? '' : ' sealed');
+    var b = document.createElement('b'); b.textContent = 'record ' + x.n;
+    var p = document.createElement('p');
+    if (ok) { got++; p.textContent = x.restored; } else p.textContent = 'sealed. ' + (room < 6 ? 'clear ' + NAMES[room] + ' to recover it.' : 'it comes back at the very end.');
+    d.appendChild(b); d.appendChild(p); r.appendChild(d);
+  });
+  document.getElementById('cnt').textContent = got + ' of ' + (C.records || []).length + ' recovered';
+  var a = document.getElementById('aud'), an = document.getElementById('audnote');
+  if (done) {
+    (C.letter || []).forEach(function (t) { var p = document.createElement('p'); p.textContent = t; l.appendChild(p); });
+    a.hidden = false;
+    a.addEventListener('loadedmetadata', function () { if (a.duration < 20) { a.hidden = true; an.textContent = 'the voice note is not here yet.'; } });
+    a.addEventListener('error', function () { a.hidden = true; });
+    a.src = '../restoration/audio/message.mp3'; a.load();
+  } else {
+    a.hidden = true; l.innerHTML = '<p class="note">the letter and the voice note open when you reach the top floor.</p>'; an.textContent = '';
+  }
+})();
+</script>
+</body>
+</html>

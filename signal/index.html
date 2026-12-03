@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d0e">
+<title>broadcast monitoring</title>
+<link rel="stylesheet" href="../shared/goal.css">
+<link rel="stylesheet" href="signal.css">
+<link rel="stylesheet" href="../shared/theme.css">
+</head>
+<body data-depth="1" data-ch="3" data-title="the radio room" data-loc="sub-level B2" data-time="10:15 PM" data-radio="the building talks to itself every night. tonight it is talking to you." data-look="pi is hiding in the dial. you of all people would know.">
+<header class="top">
+  <a class="back" href="../records/">room 2</a>
+  <h1>broadcast monitoring</h1>
+  <span class="lvl">room 3</span>
+</header>
+<main>
+  <div class="goal"><b>objective</b>
+    <p>story so far: the archive sends a secret coded message every day. nobody ever listened. you will.</p>
+    <ol><li>press power on</li><li>slide the dial to <b>3.141</b>. a whistle in the static gets lower as you get close</li><li>when the light turns green, listen and write down the 16 numbers</li><li>decode them with the key from the cabinet, type the message below</li></ol>
+  </div>
+
+  <section class="rx" aria-label="receiver">
+    <div class="row top2">
+      <button id="power" type="button" aria-pressed="false">power on</button>
+      <label class="vol">volume <input id="vol" type="range" min="0" max="100" value="70" aria-label="volume"></label>
+      <span class="lamp" id="lamp" aria-live="polite"><i></i><span id="lamptext">no lock</span></span>
+    </div>
+
+    <div class="readout" aria-live="off"><span id="freq">4.000</span><small>MHz</small></div>
+
+    <div class="scale" aria-hidden="true">
+      <svg id="scalesvg" viewBox="0 0 1000 46" preserveAspectRatio="none"></svg>
+      <i id="needle"></i>
+    </div>
+    <input id="tune" type="range" min="3000" max="5000" step="1" value="4000" aria-label="tuning, kilohertz">
+    <div class="fine" role="group" aria-label="fine tuning">
+      <button type="button" data-step="-100">-.100</button>
+      <button type="button" data-step="-10">-.010</button>
+      <button type="button" data-step="-1">-.001</button>
+      <button type="button" data-step="1">+.001</button>
+      <button type="button" data-step="10">+.010</button>
+      <button type="button" data-step="100">+.100</button>
+    </div>
+
+    <div class="meter" aria-label="signal strength"><span>signal</span><div id="segs"></div></div>
+    <canvas id="scope" width="600" height="110" aria-hidden="true"></canvas>
+
+    <div class="tx" id="tx" hidden>
+      <button type="button" id="restart">play the notice from the start</button>
+      <button type="button" id="back5">back 5 seconds</button>
+    </div>
+    <p class="note" id="nowebaudio" hidden>this device cannot do live tuning. the notice will play as soon as you reach 3.141.</p>
+  </section>
+  <audio id="notice" src="audio/notice.mp3" loop preload="auto"></audio>
+
+  <details class="cap">
+    <summary>captions, for when you cannot play audio</summary>
+    <p id="caption" class="mono"></p>
+  </details>
+
+  <section class="log">
+    <label for="pad">operator's log</label>
+    <textarea id="pad" rows="5" placeholder="write what you hear. nothing here leaves this device."></textarea>
+  </section>
+
+  <section class="file">
+    <h2>file the notice</h2>
+    <p class="lede">decoded it? type the message here.</p>
+    <form id="fileform" autocomplete="off">
+      <input id="answer" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="the notice, as words">
+      <button type="submit">file</button>
+    </form>
+    <p id="filemsg" class="msg" aria-live="polite"></p>
+    <details class="ask">
+      <summary>ask for a hint</summary>
+      <div id="hints"><p>one at a time.</p><button type="button" id="hintbtn">another hint</button></div>
+    </details>
+  </section>
+
+  <section id="done" class="done" hidden>
+    <p>message decoded. the archive has never been listened to before. you are the first.</p>
+    <p><a id="next" href="../evidence/">room 4: the evidence room</a></p>
+  </section>
+</main>
+<script>window.AR_DEV_ASSETS=[{path:'signal/audio/notice.mp3',note:'replace with your own recording (see guide)'}];</script>
+<script src="../shared/answers.js"></script>
+<script src="../shared/core.js"></script>
+<script src="../shared/story.js"></script>
+<script src="../restoration/content.js"></script>
+<script src="../shared/reveal.js"></script>
+<script src="signal.js"></script>
+</body>
+</html>

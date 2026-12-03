@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#d9dedb">
+<title>evidence room</title>
+<link rel="stylesheet" href="../shared/goal.css">
+<link rel="stylesheet" href="evidence.css">
+<link rel="stylesheet" href="../shared/theme.css">
+</head>
+<body data-depth="1" data-ch="4" data-title="the evidence room" data-loc="sub-level B3" data-time="11:02 PM" data-radio="those photos are mine. sorry about the writing on the back. i could not help it." data-look="turn the lamp on and flip the prints. the writing is only on the back.">
+<header class="top">
+  <a class="back" href="../signal/">room 3</a>
+  <h1>evidence room</h1>
+  <span class="lvl">room 4</span>
+</header>
+<main>
+  <div class="goal"><b>objective</b>
+    <p>story so far: the radio led here. R left photos as proof of why the records should stay. some have invisible writing on the back.</p>
+    <ol><li>tap a photo to flip it over</li><li>turn on the uv lamp and drag it across the back</li><li>each hidden mark is a position (I, II, III...) and a letter</li><li>fill the letters into the boxes at the bottom. they spell a place</li></ol>
+  </div>
+
+  <div class="tools">
+    <button id="uv" type="button" aria-pressed="false">uv lamp: off</button>
+    <span class="cap">keyboard: focus the lamp and use the arrow keys.</span>
+  </div>
+
+  <section id="board" class="board" aria-label="light table"></section>
+
+  <section class="seq" aria-label="sequence log">
+    <h2>sequence log</h2>
+    <p class="lede">put each letter in the box that matches its position.</p>
+    <form id="seqform" autocomplete="off">
+      <div class="cells" id="cells"></div>
+      <button type="submit">file the sequence</button>
+    </form>
+    <p id="seqmsg" class="msg" aria-live="polite"></p>
+    <details class="ask">
+      <summary>ask for a hint</summary>
+      <div id="hints"><p>one at a time.</p><button type="button" id="hintbtn">another hint</button></div>
+    </details>
+  </section>
+
+  <section id="done" class="done" hidden>
+    <p>that is the name of the lowest floor. the door is open.</p>
+    <p><a id="next" href="../witness/">room 5: the basement</a></p>
+  </section>
+</main>
+
+<div id="lamp" class="lamp" tabindex="0" role="application" aria-label="uv lamp. arrow keys move it." hidden><span>uv</span></div>
+
+<script>window.AR_DEV_ASSETS=[];</script>
+<script src="../shared/answers.js"></script>
+<script src="../shared/core.js"></script>
+<script src="../shared/story.js"></script>
+<script src="../restoration/content.js"></script>
+<script src="../shared/reveal.js"></script>
+<script src="exhibits.js"></script>
+<script src="evidence.js"></script>
+</body>
+</html>

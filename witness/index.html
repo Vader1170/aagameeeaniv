@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1c211e">
+<title>the basement: witness records</title>
+<link rel="stylesheet" href="../shared/goal.css">
+<link rel="stylesheet" href="witness.css">
+<link rel="stylesheet" href="../shared/theme.css">
+</head>
+<body data-depth="1" data-ch="5" data-title="the basement" data-loc="lowest level" data-time="11:41 PM" data-radio="you found me. sit down. i will answer everything. most of it truthfully." data-look="he lies badly. press him. he cracks fast.">
+<header class="top">
+  <a class="back" href="../evidence/">room 4</a>
+  <h1>the basement: witness records</h1>
+  <span class="lvl">room 5</span>
+</header>
+<main>
+  <details class="plan">
+    <summary>floor plan of the basement (optional)</summary>
+    <svg viewBox="0 0 400 190" role="img" aria-label="floor plan: a long corridor with stairs at each end and small rooms along one side">
+      <rect x="8" y="8" width="384" height="174" fill="none" stroke="#9aa59d" stroke-width="2"/>
+      <rect x="8" y="78" width="384" height="34" fill="#252b27"/>
+      <g fill="none" stroke="#9aa59d" stroke-width="1.5">
+        <rect x="8" y="8" width="90" height="70"/><rect x="98" y="8" width="90" height="70"/><rect x="188" y="8" width="90" height="70"/>
+        <rect x="8" y="112" width="120" height="70"/><rect x="278" y="112" width="114" height="70"/>
+        <path d="M300 8V78M340 8V78M392 8V78"/>
+      </g>
+      <g stroke="#9aa59d"><path d="M300 14H392M300 22H392M300 30H392M300 38H392M300 46H392M300 54H392M300 62H392M300 70H392"/><path d="M14 118H122M14 126H122M14 134H122M14 142H122M14 150H122M14 158H122M14 166H122M14 174H122" opacity=".7"/></g>
+      <g font-family="ui-monospace,Menlo,monospace" font-size="9" fill="#9aa59d"><text x="14" y="22">room 1</text><text x="104" y="22">room 2</text><text x="194" y="22">room 3</text><text x="306" y="22">stairs</text><text x="20" y="190" opacity="0">.</text></g>
+      <path d="M26 95H372" stroke="#e0b25c" stroke-width="2" stroke-dasharray="6 5"/><path d="M366 89l8 6-8 6" fill="none" stroke="#e0b25c" stroke-width="2"/>
+      <text x="40" y="104" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#e0b25c">route (R): corridor, stairs, corridor, stairs. slow.</text>
+    </svg>
+    <p class="cap">this plan does not match any building the archive has on record. several members of staff say it looks familiar.</p>
+  </details>
+
+  <div class="goal"><b>objective</b>
+    <p>story so far: you found R. he agreed to give a statement. he is lying about almost everything.</p>
+    <ol><li>read what R says</li><li>tap <b>press</b> to push him for more (gives hints)</li><li>if you have proof he is lying, tap <b>present</b> and pick the item that contradicts him</li><li>6 lies to catch. wrong picks cost nothing</li></ol>
+  </div>
+
+  <section id="log" class="log" aria-live="polite"></section>
+  <div id="actions" class="actions"></div>
+
+  <section id="final" class="final" hidden>
+    <div class="form">
+      <span class="lab">form R-11, field 7</span>
+      <span class="lab">reason for retention</span>
+      <b class="reason">ily</b>
+    </div>
+    <p class="sys">that is why he kept every one of them. one more room.</p>
+    <p><a id="next" href="../night/">room 6: the late call</a></p>
+  </section>
+</main>
+
+<div id="record" class="overlay" role="dialog" aria-modal="true" aria-labelledby="rectitle" hidden>
+  <div class="sheet">
+    <h2 id="rectitle">court record</h2>
+    <p class="cap">choose the item that contradicts the statement.</p>
+    <ul id="items"></ul>
+    <button type="button" id="closerec">close</button>
+  </div>
+</div>
+<script>window.AR_DEV_ASSETS=[];</script>
+<script src="../shared/answers.js"></script>
+<script src="../shared/core.js"></script>
+<script src="../shared/story.js"></script>
+<script src="../restoration/content.js"></script>
+<script src="../shared/reveal.js"></script>
+<script src="witness.js"></script>
+</body>
+</html>

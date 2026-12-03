@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#e6dfca">
+<title>office of retention and disposal</title>
+<link rel="stylesheet" href="../shared/goal.css">
+<link rel="stylesheet" href="records.css">
+<link rel="stylesheet" href="../shared/theme.css">
+</head>
+<body data-depth="1" data-ch="2" data-title="the records office" data-loc="sub-level B1, window 3" data-time="9:10 PM" data-radio="cabinet 3 has been locked for a year. i lost the key. on purpose." data-look="four digits behind that stain. you can do maths in your sleep.">
+<a class="skip" href="#desk">skip to the desk</a>
+<header class="head">
+  <div class="seal" aria-hidden="true">
+    <svg viewBox="0 0 80 80" width="64" height="64"><circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="40" r="29" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><path d="M40 16v48M20 40h40" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="40" r="6" fill="currentColor"/></svg>
+  </div>
+  <div class="title">
+    <h1>office of retention<br>and disposal</h1>
+    <p>ground floor. windows 3 and 4. please take a number.</p>
+  </div>
+  <div class="ticket" aria-label="your queue number">
+    <span>now serving</span><b>0307</b><span>that is you</span>
+  </div>
+</header>
+<nav class="back"><a href="../">back to the archive (level B1)</a></nav>
+
+<main>
+  <div class="goal"><b>objective</b>
+    <p>story so far: someone called R keeps extending the records. his paperwork is locked in cabinet 3.</p>
+    <p>goal: open the cabinet.</p>
+    <ol><li>read notice 11-b on the board</li><li>fix the 4 stained form numbers on the desk</li><li>the 4 missing digits, in order, are the cabinet code</li></ol>
+  </div>
+
+  <section class="clerk" aria-label="the clerk at window 3">
+    <p class="who">window 3</p>
+    <p>R's files. cabinet 3. the code is 4 digits and the stain ate them. calculators are allowed. i could do it faster.</p>
+  </section>
+
+  <section class="board" aria-label="notice board">
+    <h2>notices</h2>
+    <div class="notices">
+      <article class="note big" id="n11b">
+        <h3>notice 11-b: fixing a form number</h3>
+        <p>every form number has 10 digits. the last one is a check digit. here is how to find it:</p>
+        <ol>
+          <li>multiply the first 9 digits by <b>10, 9, 8, 7, 6, 5, 4, 3, 2</b> in order</li>
+          <li>add everything up</li>
+          <li>the last digit is whatever makes the total a multiple of 11</li>
+        </ol>
+      </article>
+      <article class="note"><p>windows 3 and 4 are each of the opinion that the other is smarter. this has not been resolved. please do not take sides.</p></article>
+      <article class="note"><p>staff may give advice to visitors. staff are not required to follow it.</p></article>
+      <article class="note"><h3>lost property</h3><p>one phone. left face up, found face down. no member of staff turned it over. the owner has been contacted. he says he has never told anyone that he does that.</p></article>
+    </div>
+  </section>
+
+  <section id="desk" class="desk" aria-label="the desk">
+    <h2>the desk</h2>
+    <p class="cap">the first 4 forms R ever filed. the last digit of each is under the stain.</p>
+    <div id="forms" class="forms"></div>
+  </section>
+
+  <section class="cab" aria-label="cabinet 3">
+    <h2>cabinet 3</h2>
+    <form id="lock" class="lock" autocomplete="off">
+      <div class="dials" role="group" aria-label="combination, four digits">
+        <input class="dial" inputmode="numeric" pattern="[0-9]" maxlength="1" aria-label="digit 1" autocomplete="off">
+        <input class="dial" inputmode="numeric" pattern="[0-9]" maxlength="1" aria-label="digit 2" autocomplete="off">
+        <input class="dial" inputmode="numeric" pattern="[0-9]" maxlength="1" aria-label="digit 3" autocomplete="off">
+        <input class="dial" inputmode="numeric" pattern="[0-9]" maxlength="1" aria-label="digit 4" autocomplete="off">
+      </div>
+      <button type="submit">try the cabinet</button>
+    </form>
+    <p id="lockmsg" class="msg" aria-live="polite"></p>
+    <details class="ask">
+      <summary>ask the clerk for help</summary>
+      <div id="hints"><p>the clerk has opinions. ask for one at a time.</p><button type="button" id="hintbtn">another hint</button></div>
+    </details>
+  </section>
+
+  <section id="opened" class="opened" hidden>
+    <h2>cabinet 3: contents</h2>
+    <article class="folder">
+      <h3>R's paperwork</h3>
+      <p>365 forms. one per day. all signed R. all asking the same thing: keep all 15 records alive for one more day.</p>
+      <p>a pencil note from the clerk: <em>he asked if he could ask for longer. the form has no box for that.</em></p>
+      <p class="cap">a few of his reasons, in his own handwriting:</p>
+      <table class="reasons">
+        <tbody>
+          <tr><th>day 1</th><td>not finished.</td></tr>
+          <tr><th>day 2</th><td>she replied.</td></tr>
+          <tr><th>day 3</th><td>it was a good day.</td></tr>
+          <tr><th>day 4</th><td>we were dumb about it again.</td></tr>
+          <tr><th>day 31</th><td>voice note.</td></tr>
+          <tr><th>day 88</th><td>gym photo was well received. no regrets.</td></tr>
+          <tr><th>day 120</th><td>we both gave advice we will not follow. in the same call.</td></tr>
+          <tr><th>day 205</th><td>different cities. still here.</td></tr>
+          <tr><th>day 300</th><td>i missed her.</td></tr>
+          <tr><th>day 364</th><td>tomorrow is day 365. i have a plan.</td></tr>
+        </tbody>
+      </table>
+    </article>
+    <article class="folder card">
+      <h3>the secret radio</h3>
+      <p>every day at 03:14 the archive broadcasts a coded message on <b>3.141 MHz</b>, from room 3.</p>
+      <p><b>the key is your cabinet code</b>, repeating (1, 2, 2, 9, 1, 2, 2, 9...).</p>
+      <p>how the code works:</p>
+      <ol>
+        <li>each letter becomes a number (a = 1 ... z = 26)</li>
+        <li>add the next key digit</li>
+        <li>if it passes 26, subtract 26</li>
+        <li>the radio reads out each result as two digits</li>
+      </ol>
+      <p class="cap">to decode, go backwards: subtract the key digit. if you hit 0 or less, add 26. example: radio says 08, key 9: 8 - 9 = -1, plus 26 = 25 = y.</p>
+    </article>
+    <p class="proceed"><a href="../signal/" id="next">room 3: the radio room</a></p>
+  </section>
+</main>
+<footer class="foot">form R-11 and its relatives are the property of the office. please do not take them home.</footer>
+<script src="../shared/answers.js"></script>
+<script src="../shared/core.js"></script>
+<script src="../shared/story.js"></script>
+<script src="../restoration/content.js"></script>
+<script src="../shared/reveal.js"></script>
+<script src="records.js"></script>
+</body>
+</html>

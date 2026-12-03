@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f3ecdf">
+<title>top floor</title>
+<link rel="stylesheet" href="restoration.css">
+<link rel="stylesheet" href="../shared/theme.css">
+</head>
+<body data-depth="1" data-ch="7" data-title="the top floor" data-loc="roof level" data-time="11:58 PM" data-radio="go on. open it. i will wait right here." data-look="almost midnight. everything you need is already in your hands.">
+<main>
+
+  <section id="door" class="sec door">
+    <p class="small">top floor</p>
+    <h1>the door wants a sentence.</h1>
+    <p class="soft">there is a window at the end of the corridor. the first daylight in the whole building. the door has one question: why did he keep all of it? the answer is a sentence, and you already have all six pieces, one from every room.</p>
+    <div id="keyrow" class="kb-door"></div>
+    <form id="doorform" autocomplete="off">
+      <label for="reason" class="sr">reason for retention</label>
+      <input id="reason" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="type the sentence">
+      <button type="submit">open</button>
+    </form>
+    <p id="doormsg" class="msg" aria-live="polite"></p>
+    <p class="soft"><a href="../night/">back to the late call</a></p>
+  </section>
+
+  <section id="findings" class="sec" hidden>
+    <p class="small">case cf-1208</p>
+    <h2>findings</h2>
+    <ol id="findlist"></ol>
+    <button type="button" class="go" id="tofind">file the findings</button>
+  </section>
+
+  <section id="review" class="sec" hidden>
+    <p class="small">retention review. day 365.</p>
+    <h2>reviewing authority: you</h2>
+    <p>last step. 15 records (and 10 late ones) are due for retirement today. pick one option, then sign.</p>
+    <form id="reviewform">
+      <label class="opt"><input type="radio" name="d" value="retire"> retire all 15 records</label>
+      <label class="opt"><input type="radio" name="d" value="extend"> extend by one day</label>
+      <label class="opt"><input type="radio" name="d" value="retain"> retain them. forever.</label>
+    </form>
+    <p id="revmsg" class="reply" aria-live="polite"></p>
+    <div id="signbox" hidden>
+      <p class="small">signature of subject A</p>
+      <canvas id="sig" width="600" height="260" aria-label="signature box. draw with a finger or a mouse."></canvas>
+      <div class="row">
+        <button type="button" class="alt" id="clearsig">clear</button>
+        <button type="button" class="go" id="filesig" disabled>sign and file</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="restore" class="sec wide" hidden>
+    <div class="ring" aria-hidden="true">
+      <svg id="ringsvg" viewBox="0 0 200 200"></svg>
+      <span id="ringtext">retained</span>
+    </div>
+    <div id="certificate" class="cert" hidden>
+      <p>retained. period: forever.</p>
+      <p class="sigs"><span>signed: R (365 times)</span><span>A: <img id="sigimg" alt="her signature" hidden></span></p>
+    </div>
+    <article id="card" class="card" aria-live="polite">
+      <p class="small" id="cardn"></p>
+      <p class="archive" id="cardarch"></p>
+      <p class="restored" id="cardrest"></p>
+    </article>
+    <div class="row mid"><button type="button" class="go" id="nextrec" disabled>next record</button></div>
+    <p class="small mid" id="count"></p>
+  </section>
+
+  <section id="letter" class="sec" hidden>
+    <div id="letterbody" class="letter"></div>
+    <button type="button" class="go" id="toaudio">play the recording</button>
+  </section>
+
+  <section id="voice" class="sec" hidden>
+    <p class="small">one more record</p>
+    <p class="soft">headphones on. press play. close your eyes at the end.</p>
+    <audio id="msg" src="audio/message.mp3" controls preload="metadata"></audio>
+    <p id="audiowarn" class="devwarn" hidden></p>
+    <details class="tr"><summary>read it instead</summary><div id="transcript"></div></details>
+    <div id="songbox" hidden>
+      <p class="small" id="songtitle"></p>
+      <audio id="song" controls preload="none"></audio>
+    </div>
+    <div id="photos" class="photos" hidden></div>
+    <button type="button" class="go" id="toend">continue</button>
+  </section>
+
+  <section id="end" class="sec end" hidden>
+    <p>retained. next review: 8 december 2027.</p>
+    <p>reviewing authority: both of us. outcome: already decided. ilyyy.</p>
+    <p><a id="ics" class="go" download="retention-review.ics" href="#">add the next review to your calendar</a></p>
+    <p class="sign" id="sign"></p>
+  </section>
+
+</main>
+<script>window.AR_DEV_ASSETS=[{path:'restoration/audio/message.mp3',note:'must be your recording (over 20 seconds) or the audio block stays hidden'}];</script>
+<script src="../shared/answers.js"></script>
+<script src="../shared/config.js"></script>
+<script src="../shared/core.js"></script>
+<script src="../shared/story.js"></script>
+<script src="content.js"></script>
+<script src="../shared/reveal.js"></script>
+<script src="restoration.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+/* all the words on the last page live here. edit freely: keep each line inside its quotes.
+   write it the way you would say it. nothing in this file is run as code except the quotes and commas. */
+window.AR_CONTENT = {
+
+  findings: [
+    'case solved. the records never retired because R extended them by one day, every day, for 365 days.',
+    'R is one guy. he built the archive, the records office, the radio, the evidence room and the basement. the clerks are also him. he is a little sorry about the clerks.',
+    'the badge said A because the file was always about A. there was no investigator. there was only you.',
+    'the little soldier in the corner of every room was never watching you. he was watching over you. that was a gift. you have it on your shelf.',
+    'R also kept 10 late filings in a drawer. all from this year. none of them retired either.',
+    'the 15 records are about two people. you are one of them. the other one is very much in love with you.',
+    'to retire a record, both people have to sign. he has signed every day. one signature left: yours.'
+  ],
+
+  review: {
+    retire: 'denied. both of you have to sign and he has refused 365 times. he will also sulk.',
+    extend: 'one more day? babyy i want forever, not one more day. pick again.',
+    retain: 'retained. forever. (not an option on the form. i drew the box myself.)'
+  },
+
+  records: [
+    { n: '0001', archive: 'a corridor outside a classroom. a door held open a little too long. the person holding it is hoping someone walks through.',
+      restored: 'i held sooo many doors open for you in grade 8. i thought i was being smooth. i have since been told i was not.' },
+    { n: '0002', archive: 'an invitation to a birthday, issued by a parent. reaction of the recipient: excited and nervous, both at maximum.',
+      restored: 'your mum invited me to your birthday. technically. i was so excited and so nervous i could not tell which was which. i still feel exactly like that right before i see you, or right before a callll.' },
+    { n: '0003', archive: 'a third party (a.) was observed. conclusion: they were together. filed as a loss. conclusion incorrect. correction never filed.',
+      restored: 'i thought aarav was your boyfriend and i was properly sad about it. he was not. filing the correction now, a bit late. sorry aarav. sorry me.' },
+    { n: '0004', archive: 'a birthday. a song, unprompted. a seat next to the recipient. all three retained.',
+      restored: 'you sang let it go at your own birthday and looked like the floor should swallow you. then you sat next to me. i have thought about that seat way more than i will admit. okay i will admit it. so so much.' },
+    { n: '0005', archive: 'mathematics competitions. the two subjects began to be seated near each other. third parties noticed and drew conclusions. the conclusions were correct.',
+      restored: 'maths competitions were my excuse to be near you. at vit all my friends shipped us and i told them to stop, not very hard. also you are better at maths than me. no do not argue. we are both dumb and the other one is smarter. i will never win that fight.' },
+    { n: '0006', archive: 'a fragrance was worn at a competition. noted by subject A. subject R was not informed until much later.',
+      restored: 'technothlon is where i got properly smitten. you told me months later that you loved the perfume i wore. i would have worn it every single day if i knew. i am wearing it now. kind of.' },
+    { n: '0007', archive: 'at a camp, subject A assigned subject R a label. the label was inaccurate. both parties found this very funny. appeal pending.',
+      restored: 'amti is where it became impossible for me not to talk to you. you called me gay at some point and we both died laughing. we still do. appeal still pending.' },
+    { n: '0008', archive: 'a departure. subject A left the school. subject R\'s internal file is lengthy. reviewed many times. not retired.',
+      restored: 'when you left in grade 9 i was so sad. i never said it. i am saying it now, a bit late: i missed you sooo much.' },
+    { n: '0009', archive: 'subject A returned for a school event. recorded intention of subject R: "not wasting this."',
+      restored: 'you came back for project day and i decided right there that i was not wasting it. i have never been so organised about anything in my life.' },
+    { n: '0010', archive: 'an operation across two days. one friend of subject R. several friends of subject A. subject R maintains it was a coincidence.',
+      restored: 'the two day thing was not a coincidence. it was a plan. there were arrows. thank you to everyone who helped, knowingly or not. and yes, i did it all to get to you.' },
+    { n: '0011', archive: '8 december 2025. restricted.',
+      restored: '8 december 2025. we got together. of every plan i have ever made, it is the only one i am completely happy worked. best day of my life, honestly.' },
+    { n: '0012', archive: 'a first kiss. initiated by subject A, as previously announced. both parties nervous. retained at both parties\' request.',
+      restored: 'you said you would, and you did. i was so nervous. my lips remember it very well. that is all i am saying on a website. (it was hot.)' },
+    { n: '0013', archive: 'a hug, on subject A\'s birthday. duration not recorded. subject R reports it was the right length and also not long enough.',
+      restored: 'your birthday, 29 december. the hug. i have replayed it more than once. i like picking you up too, since we are being honest. you pretend you do not like it. you do. you reallyyy do.' },
+    { n: '0014', archive: 'a phone, left face up, found face down. subject R reports he has never told anyone he does this.',
+      restored: 'you flipped my phone over exactly the way i do. i have never told anyone i do that. you just did it. i noticed. i said nothing. i have thought about it a lottt since.' },
+    { n: '0015', archive: 'distance. ongoing. new entries added daily. cannot be retired because it has not finished.',
+      restored: 'we are in different places and i hate it. but i love talking to you, i love showing up in your messages, and i would take a boring chat with you over anything else. i want my arms around you so badly. that is most of what this year was.' },
+    { n: '0016', archive: 'late filing. 31 december. a long walk. a dress. both retained, neither archived properly because the filer was staring.',
+      restored: 'we spent new year\'s together and walked for ages and your dress was unreal. i kept losing the thread of what you were saying because i was just looking at you. best way to start a year, babyy.' },
+    { n: '0017', archive: 'late filing. a basement. several visits. activities listed: talking, walking, kissing. kissing listed three times.',
+      restored: 'all those evenings in the basement. we talked, we walked, and we kissed, a lottt. i walked home every time like my feet were not touching the floor. the basement is ours now. i am not letting anyone take it.' },
+    { n: '0018', archive: 'late filing. a gift: one toy soldier with binoculars. purpose stated by the giver: surveillance. affectionate.',
+      restored: 'i gave you a soldier with binoculars so you know i am always watching you, always with you, always on your side. also i just like watching you. you gave me so many gifts back and i keep every single one.' },
+    { n: '0019', archive: 'late filing. february. subject A relocated to hyderabad. distance recorded. feelings recorded, at length.',
+      restored: 'in february you left for hyderabad and i pretended i was fine. i was not fine. i missed you so so much and i still do every day.' },
+    { n: '0020', archive: 'late filing. a 7 day maths camp. different batches. subject R seen at every possible meal next to subject A. one sneaky kiss. filed under: worth it.',
+      restored: 'ramtp in may. seven days, different batches, and i still found you for every meal. i just wanted to sit next to you and eat. and that sneaky kiss. best part of the whole camp. i would do it again right now. in front of everyone.' },
+    { n: '0021', archive: 'late filing. a call that ran until nearly morning. subject R could not speak. subject R typed all night. subject A talked. both parties were in heaven.',
+      restored: 'that night i could not talk, so i typed and you talked, and it went on and on. it was honestly one of my favourite nights ever. you laughing in my ear while i grinned at my screen like a fool.' },
+    { n: '0022', archive: 'late filing. diwali. photographs received. subject R reports lack of focus lasting several hours.',
+      restored: 'your diwali pics. i cannot even. you looked incredible and i looked at them for way too long. i still do. you know exactly what you do to me.' },
+    { n: '0023', archive: 'late filing. the sat. a low day. videos received from subject A. mood status afterwards: restored.',
+      restored: 'after the sat i felt really down and then your videos came in and fixed me completely. you cheered me up so hard. you always know how.' },
+    { n: '0024', archive: 'late filing. gym photographs sent by subject R. replies received from subject A. subject R has not recovered.',
+      restored: 'i send you gym pics and your replies make my whole body wake up. you are so bad for my focus. and i am so into it. wait till i see you in person.' },
+    { n: '0025', archive: 'late filing. a song, a nickname, a word. "tum ho toh". "baby". "my love". "stoopid". all four on constant loop.',
+      restored: 'tum ho toh is our song. you call me baby and my love and i melt every single time. and you keep calling yourself stoopid, and you are not, and i will keep telling you until you believe me.' },
+    { n: '0026', archive: 'the investigator. assigned today. has read 15 records. status: not retired.',
+      restored: 'this one is still happening. that is why none of the others could be retired. that was the answer to the whole case. you.' }
+  ],
+
+  letter: [
+    'hi aishuuu.',
+    'yes. i built a whole haunted basement archive just to flirt with you. no regrets.',
+    'the real finding is simple. none of those records retired because i kept extending them, one day at a time, for 365 days. i wanted to keep all of it. i want to keep all of you.',
+    'there is a recording after this. headphones on. at the end you close your eyes. okay?',
+    'ily so so muchh. happy anniversary my love.'
+  ],
+
+  /* same words as the recording script in the guide. if you change what you say, change this too. */
+  transcript: [
+    'hi aishuuu. hi babyy.',
+    'okay. i am recording this in my room, talking to my phone like a weirdo. just listen.',
+    'first. you got to the end. with hints or without, i do not care. i just wanted you here.',
+    'second. i am sorry about the clerks. i am not sorry about the forms. the forms were art.',
+    'now i am going to tell you things properly, because it has been a whole year.',
+    'in grade 8 your mum invited me to your birthday. technically your mum. i was so excited and so nervous at the same time, and i have felt like that around you ever since.',
+    'also. aarav. i thought he was your boyfriend. i was properly sad and i never said. he was not. i am telling you anyway.',
+    'in grade 9 you sang let it go at your own birthday and you were so embarrassed, and then you sat next to me. i am not telling you what i was thinking. it was a lottt.',
+    'when you left school i was really sad and i did not know what to do with it. then you came back for project day and i decided i was not wasting it. the two days, my friend, your friends, all of it. it was not a coincidence. you worked that out ages ago. it was a plan, it worked, and i am not sorry at all.',
+    'this year is not how i imagined it, because we are far away, and i hate that. but i love talking to you. i love when you just turn up in my messages. showing up for you makes me happy. it is honestly my favourite thing.',
+    'and the gifts. you gave me so many, and i gave you a soldier with binoculars. the one in the corner of every room here? that is me. always watching over you, always with you. i mean that.',
+    'ramtp. seven days. different batches, and i still found you at every single meal. and the sneaky kiss. i think about it more than is healthy.',
+    'and the night i could not talk, so i typed. you talked for hours and i just smiled at my screen. i would give a lot to have that night again.',
+    'after the sat you sent me those videos and i felt better instantly. and your diwali pictures, ufff. and the way you reply to my gym pics. you are dangerous, you know that.',
+    'and i know you need to hear this, so listen. i am not going anywhere. you are not getting left. not by me. never.',
+    'i give people so much advice and follow none of it. you do the same, we have established that. but one piece i am following. if you feel something, tell the person. so. ilyyy. so so muchh. like a stupid amount.',
+    'okay. close your eyes. now.',
+    'imagine we are somewhere, it does not matter where. an ordinary day. nothing is happening. you are there, i am there, and i am doing a terrible job of pretending i am not obsessed with you.',
+    'you say something dumb. i say something dumber. we are both laughing.',
+    'you flip my phone over, the way i do, and i pretend i did not notice.',
+    'and i pick you up, because i love doing that, and you act like you do not, but you do.',
+    'then i pull you in and kiss you. slowly. like we have all the time in the world. because we do.',
+    'that is all i want. a lot of ordinary days, with you in them. and a lot of ordinary nights too. you know what i mean.',
+    'okay. open your eyes.',
+    'ily. happy anniversary, aishu. i am right here. talk soon, my love.'
+  ]
+};
